@@ -3,7 +3,7 @@
 * It provides tools for managing **requests, responses, sessions, cookies, file uploads, and headers**.
 
 Under the hood, HttpFoundation replaces the use of PHP's superglobals ($_GET, $_POST, $_SERVER, $_FILES, etc.) with an object-oriented approach.<br><br>
-When Symfony initializes a Request object, it does this:
+When Symfony initializes a **Request** object, it does this:
 ```
 $request = Request::createFromGlobals();
 ```
